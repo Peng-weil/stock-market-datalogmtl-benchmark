@@ -1,0 +1,59 @@
+{
+  "figures": {
+    "3": {
+      "filename": "query-cumulative"
+    },
+    "4": {
+      "filename": "materialisation-horizon-scale"
+    },
+    "5": {
+      "filename": "window-maintenance"
+    },
+    "6": {
+      "filename": "query-request-latency"
+    },
+    "7": {
+      "filename": "recursive-horizon-costs"
+    },
+    "8": {
+      "filename": "window-output-changes"
+    }
+  },
+  "tables": {
+    "5": {
+      "format": "csv"
+    },
+    "6": {
+      "format": "csv"
+    },
+    "7": {
+      "format": "csv"
+    },
+    "8": {
+      "format": "csv"
+    },
+    "9": {
+      "format": "csv"
+    },
+    "12": {
+      "format": "csv"
+    }
+  },
+  "data_sha256": {
+    "compilation.csv": "e0898b9ab09b756f4d5ba60bb76c8d6b7a5d3eb9bd2ed20895a9413163b39345",
+    "generator-example-check.json": "cd0812f3dc4776b08483109437fd13a8030ca86a07eb8541e2bbe780218d4f4a",
+    "generator-transfer-check.json": "1896f171917220dfc3e9418a533d7fc7c0344d628c13d3ed5984175afb16a649",
+    "generator-transfer-plan.json": "e998e2a6f73c0ee51a0f5554c8c05ba90831524d7b9821c238f31d255b53655f",
+    "materialisation-readings.csv": "a3c3cdf6ca48b9a6ce67568632728602ea3a9d0060526414268ba20e146f9e86",
+    "materialisation.csv": "642b5610b0afb8b92e28036abd6833f86a66f9585c5f866d675526a40c9739da",
+    "query-cumulative.csv": "a8fcb869ba8ae934122eb97680f8d8615cfd7c1944836da65c5173f270004cc6",
+    "query-request-latency.csv": "fcb6dba7d081ceaf28a4e7b63956147af1f25621d188ba78922bc92f14d6b7f5",
+    "query-responses.csv": "c61620957b6c7ca8169af6d83f136bc5f046e9d20576fd7cfc58f3dc594e1857",
+    "query-summary.csv": "6b0a855ecb84b34f53181f1e2daf9de6b31ee0c83f20f56ff11be1463edf88e3",
+    "query-trials.csv": "5730d1e2feee2294cad8e67ca57ba45e05d6f92ea32a27f98b2ea059cd07bce3",
+    "window-output-points.csv": "a157c6971678e35f599dd070190f21c56f432ab01678cbf8deb0e6acee76575d",
+    "window-paired.csv": "808161f909cf791584744f5001470ad176c35e272f514abfa4652599617dc417",
+    "window-readings.csv": "641b1c68729cb0d5a5e76d21814992fadd7a2fa9333d9aa2ab912f7f157aed64",
+    "window-summary.csv": "7f6ba0813e28203c72566d9bb191c7a80f33921bd9cd3a2b1abe5b6b09f1561b"
+  }
+}

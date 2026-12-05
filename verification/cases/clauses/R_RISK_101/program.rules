@@ -1,0 +1,1 @@
+AuditResult(X,W):-RiskState(X,W),PersistentDownTrend(X,W)

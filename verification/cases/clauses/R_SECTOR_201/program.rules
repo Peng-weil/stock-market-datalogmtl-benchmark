@@ -1,0 +1,1 @@
+AuditResult(X,S,W):-ConfirmedMomentum(X,S,W),Diamondminus[1,1]ConfirmedMomentum(X,S,W)

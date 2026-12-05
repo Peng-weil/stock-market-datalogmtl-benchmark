@@ -1,0 +1,1 @@
+AuditResult(S,W):-SectorReturn_GE_0p02(S,W)

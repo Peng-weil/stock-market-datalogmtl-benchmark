@@ -1,0 +1,15 @@
+[[suspension]]
+stock = "603019"
+start = "2025-05-26"
+end = "2025-06-09"
+resumed = "2025-06-10"
+notice = "曙光信息产业股份有限公司公告 2025-041"
+url = "https://static.cninfo.com.cn/finalpage/2025-06-10/1223827020.PDF"
+
+[[suspension]]
+stock = "600030"
+start = "2022-01-19"
+end = "2022-01-26"
+resumed = "2022-01-27"
+notice = "中信证券股份有限公司 A 股股票停复牌提示性公告（临 2022-006）"
+url = "https://www.citics.com/newsite/tzzgx/ggyth/gg/aggg/202201/P020220123582045122147.pdf"

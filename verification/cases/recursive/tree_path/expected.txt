@@ -1,0 +1,5 @@
+ReachableStockDrop(e,a,h)@[0,0]
+ReachableStockDrop(e,a,h)@[8,8]
+ReachableStockDrop(e,b,h)@[1,1]
+ReachableStockDrop(e,b,h)@[7,7]
+ReachableStockDrop(e,c,h)@[5,5]

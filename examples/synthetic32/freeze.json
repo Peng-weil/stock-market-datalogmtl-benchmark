@@ -1,0 +1,19 @@
+{
+  "frozen_utc": "2026-11-29T13:43:23.164785+00:00",
+  "purpose": "Independent expectations fixed from designed price paths before running reasoning on this fixture.",
+  "assessment": [
+    "2032-04-19",
+    "2032-05-12"
+  ],
+  "case_count": 14,
+  "sha256": {
+    "make_example.py": "a8c00af1c5acc14aed2528a063532a7c1ff2b8e483296da9630d2164cc6e245b",
+    "expected.csv": "66100cf4ecbca0d2f5984f4605a0b4ad61e5a280d41ad111ac02a1345bb0129e",
+    "input/indices.csv": "616d20780341e425241a0b9268dd73c0ae075a5df28dbdb6226e557bda3675a1",
+    "input/memberships.csv": "1da871dc4cab53a6b978c24e2ca03e3afd720b84451a341790e38d4ba80b2ff5",
+    "input/quotes.csv": "48ed56fdb0e9d3403f60508c7e86ca35d5c9768f155180e6cc9bc7b003a12e7d",
+    "input/suspensions.csv": "d3baef08d542cd37c3363b59fa5d67450dccdfc07f2a429ecbb201943eadaa96"
+  },
+  "original_builder_sha256": "505d1ff8c8ab8af6a002a2ba9de43b2afd645e29c2636b22cd55ba3788c60560",
+  "source_normalisation": "Comments only; executable AST, inputs and predeclared expected answers are unchanged."
+}

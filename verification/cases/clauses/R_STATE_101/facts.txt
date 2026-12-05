@@ -1,0 +1,2 @@
+UpTrend(apart_x,apart_w)@[30,30]
+UpTrend(positive_x,positive_w)@[0,12]

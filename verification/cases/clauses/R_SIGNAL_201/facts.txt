@@ -1,0 +1,6 @@
+SectorSupportedTrend(apart_x,apart_s,apart_w)@[32,32]
+SectorSupportedTrend(positive_x,positive_s,positive_w)@[0,12]
+SectorSupportedTrend(skipstrongmomentum_x,skipstrongmomentum_s,skipstrongmomentum_w)@[0,12]
+StrongMomentum(apart_x,apart_w)@[30,30]
+StrongMomentum(positive_x,positive_w)@[0,12]
+StrongMomentum(skipsectorsupportedtrend_x,skipsectorsupportedtrend_w)@[0,12]

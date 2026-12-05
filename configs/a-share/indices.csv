@@ -1,0 +1,7 @@
+sector_name,index_code,index_name,market_prefix,index_provider,lookup_api,verified,verification_note
+电子,930652,中证电子指数,csi,中证指数有限公司,ak.index_csindex_all,True,exact full-name match in CSIndex official index list
+计算机,930651,中证计算机主题指数,csi,中证指数有限公司,ak.index_csindex_all,True,exact full-name match in CSIndex official index list
+金融,000934,中证金融地产指数,csi,中证指数有限公司,ak.index_csindex_all,True,exact full-name match in CSIndex official index list
+新能源,399808,中证新能源指数,csi,中证指数有限公司,ak.index_csindex_all,True,exact full-name match in CSIndex official index list
+医药,000933,中证医药卫生指数,csi,中证指数有限公司,ak.index_csindex_all,True,exact full-name match in CSIndex official index list
+消费,000932,中证主要消费指数,csi,中证指数有限公司,ak.index_csindex_all,True,exact full-name match in CSIndex official index list

@@ -1,0 +1,1 @@
+AuditResult(X,W):-DeathCross(X,W),Diamondminus[1,5]GoldenCross(X,W)

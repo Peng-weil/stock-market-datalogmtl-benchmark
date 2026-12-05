@@ -1,0 +1,6 @@
+MAHeldUntilSectorRally(apart_x,apart_s,apart_w)@[32,32]
+MAHeldUntilSectorRally(positive_x,positive_s,positive_w)@[0,12]
+MAHeldUntilSectorRally(skipresilientonsectordrop_x,skipresilientonsectordrop_s,skipresilientonsectordrop_w)@[0,12]
+ResilientOnSectorDrop(apart_x,apart_s,apart_w)@[30,30]
+ResilientOnSectorDrop(positive_x,positive_s,positive_w)@[0,12]
+ResilientOnSectorDrop(skipmahelduntilsectorrally_x,skipmahelduntilsectorrally_s,skipmahelduntilsectorrally_w)@[0,12]

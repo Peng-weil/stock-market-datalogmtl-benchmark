@@ -1,0 +1,39 @@
+
+% R_STATE_101
+PersistentUpTrend(X,W):-UpTrend(X,W),Diamondminus[1,1]UpTrend(X,W)
+
+% R_STATE_102
+PersistentDownTrend(X,W):-DownTrend(X,W),Diamondminus[1,1]DownTrend(X,W)
+
+% R_SIGNAL_101
+StrongMomentum(X,W):-PersistentUpTrend(X,W),MomentumLongSignal(X,W)
+
+% R_SECTOR_101
+SectorSupportedTrend(X,S,W):-ConsistentUp(X,S,W),PersistentUpTrend(X,W)
+
+% R_RISK_101
+ElevatedRisk(X,W):-RiskState(X,W),PersistentDownTrend(X,W)
+
+% R_SIGNAL_102
+RecoveryCandidate(X,W):-GoldenCross(X,W),Diamondminus[1,1]ElevatedRisk(X,W)
+
+% MH1
+DeathCrossAfterGolden(X,W):-DeathCross(X,W),Diamondminus[1,5]GoldenCross(X,W)
+
+% MH2
+SectorDropBeforeDeathCross(X,S,W):-BelongsToSector(X,S,W),SectorDrop(S,W),MAAboveLastFive(X,W),Diamondplus[1,5]DeathCross(X,W)
+
+% MH3
+GoldenCrossAfterFiveBelow(X,W):-GoldenCross(X,W),Boxminus[1,5]MA5BelowMA20Step(X,W)
+
+% MH4
+AllAboveAfterGoldenCross(X,W):-GoldenCross(X,W),Boxplus[1,5]MA5AboveMA20Step(X,W)
+
+% MH5
+CrossOnSustainedVolume(X,S,W):-BelongsToSector(X,S,W),GoldenCross(X,W),VolumeRatio20_GE_1p0(X,W),VolumeRatio20_GE_1p0Step(X,W)Since[1,5]SectorRally(S,W)
+
+% MH6
+MAHeldUntilSectorRally(X,S,W):-BelongsToSector(X,S,W),SectorDrop(S,W),MAAboveLastFive(X,W),MA5AboveMA20Step(X,W)Until[1,5]SectorRally(S,W)
+
+% MH7
+ResilientOnSectorDrop(X,S,W):-SectorDrop(S,W),DivergentStock(X,S,W),MAAboveSinceVolume(X,W)

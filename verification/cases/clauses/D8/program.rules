@@ -1,0 +1,1 @@
+AuditResult(X,P,W,N):-Diamondminus[1,1]InDrawdown(X,P,W,K),SuspendedStep(K,N)

@@ -1,0 +1,6 @@
+HighVolatility(apart_x,apart_w)@[30,30]
+HighVolatility(positive_x,positive_w)@[0,12]
+HighVolatility(skipwindowreturn_le_m0p05_x,skipwindowreturn_le_m0p05_w)@[0,12]
+WindowReturn_LE_m0p05(apart_x,apart_w)@[32,32]
+WindowReturn_LE_m0p05(positive_x,positive_w)@[0,12]
+WindowReturn_LE_m0p05(skiphighvolatility_x,skiphighvolatility_w)@[0,12]

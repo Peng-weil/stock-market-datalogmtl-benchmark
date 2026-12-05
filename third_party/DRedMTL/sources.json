@@ -1,0 +1,16 @@
+{
+  "commit": "a2a0960f11b0b9d4ba3bbd85128e644c5576ad7f",
+  "files": {
+    "DRED_mtl.py": {
+      "upstream_sha256": "9fdbf779832ad946f4318e372edb3c9783de7a3811fd4102cb07d2c643637f53",
+      "attachment_sha256": "774d1c039517e5469d369f86e06403e735f6d0f3d04bb748e67b21887653d88b",
+      "runtime_sha256": "29d584cdf5dc560a8e1b118ac80608a8f3068367ba2aa87191e58d50c2675894"
+    },
+    "count_exp.py": {
+      "upstream_sha256": "1b2f2ff595aac7eadfc86210c5a18bd5c29b2d61019016d46151af5264959e1d",
+      "attachment_sha256": "ce5c6a884130185eea7ca148b79d73eaeab6c3a462fed6d498fe890dc1ea8e2a",
+      "runtime_sha256": "c5d316d3b9265ecb318cd0b700a3f67085c2ef10b497a846634eb69367655de4"
+    }
+  },
+  "patch_sha256": "b5c9612f323bbb1ab28eee63a23669db875e48c08e2c78cb143e8cd0b56332ae"
+}

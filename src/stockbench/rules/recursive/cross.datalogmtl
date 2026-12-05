@@ -1,0 +1,6 @@
+% R_SIGNAL_001
+GoldenCross(X,W):-MA5AboveMA20(X,W),Diamondminus[1,1]MA5BelowMA20(X,W)
+% R1
+CrossEpisode(X,W):-GoldenCross(X,W)
+% R2
+CrossEpisode(X,W):-MA5AboveMA20(X,W),Diamondminus[1,1]CrossEpisode(X,W)

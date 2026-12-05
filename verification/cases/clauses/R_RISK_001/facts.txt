@@ -1,0 +1,1 @@
+WindowVolatility_GE_0p03(positive_x,positive_w)@[0,12]

@@ -1,0 +1,1 @@
+Answer(X):-Now(X),Diamondminus[1,1]Held(X)

@@ -1,0 +1,1 @@
+AuditResult(X,W):-GoldenCross(X,W),Boxminus[1,5]MA5BelowMA20Step(X,W)

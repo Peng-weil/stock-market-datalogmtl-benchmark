@@ -1,0 +1,1 @@
+SectorReturn_GE_0p02(positive_s,positive_w)@[0,12]

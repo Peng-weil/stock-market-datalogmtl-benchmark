@@ -1,0 +1,1 @@
+AuditResult(X,W):-MA5AboveMA20(X,W),Diamondminus[1,1]MA5BelowMA20(X,W)

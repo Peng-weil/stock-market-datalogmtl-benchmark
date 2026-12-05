@@ -1,0 +1,2 @@
+ReachableStockDrop(E,X,H):-QueryAnchor(E,X,H),StockDrop(X,H)
+ReachableStockDrop(E,Y,H):-Diamondminus[1,5]ReachableStockDrop(E,X,H),LinkedStock(X,Y,H),StockDrop(Y,H)

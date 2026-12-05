@@ -1,0 +1,418 @@
+{
+  "R_STATE_001": {
+    "group": "layered",
+    "head": "UpTrend",
+    "source": "UpTrend(X,W):-MA5AboveMA20(X,W),WindowReturn_GT_0(X,W)",
+    "operators": [],
+    "source_order": 1
+  },
+  "R_STATE_002": {
+    "group": "layered",
+    "head": "DownTrend",
+    "source": "DownTrend(X,W):-MA5BelowMA20(X,W),WindowReturn_LT_0(X,W)",
+    "operators": [],
+    "source_order": 2
+  },
+  "R_RISK_001": {
+    "group": "layered",
+    "head": "HighVolatility",
+    "source": "HighVolatility(X,W):-WindowVolatility_GE_0p03(X,W)",
+    "operators": [],
+    "source_order": 3
+  },
+  "R_RISK_002": {
+    "group": "layered",
+    "head": "RiskState",
+    "source": "RiskState(X,W):-HighVolatility(X,W),MaxDrawdown_GE_0p10(X,W)",
+    "operators": [],
+    "source_order": 4
+  },
+  "R_RISK_003": {
+    "group": "layered",
+    "head": "RiskState",
+    "source": "RiskState(X,W):-HighVolatility(X,W),WindowReturn_LE_m0p05(X,W)",
+    "operators": [],
+    "source_order": 5
+  },
+  "R_SIGNAL_001": {
+    "group": "layered",
+    "head": "GoldenCross",
+    "source": "GoldenCross(X,W):-MA5AboveMA20(X,W),Diamondminus[1,1]MA5BelowMA20(X,W)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 6
+  },
+  "R_SIGNAL_002": {
+    "group": "layered",
+    "head": "DeathCross",
+    "source": "DeathCross(X,W):-MA5BelowMA20(X,W),Diamondminus[1,1]MA5AboveMA20(X,W)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 7
+  },
+  "R_SIGNAL_003": {
+    "group": "layered",
+    "head": "MomentumLongSignal",
+    "source": "MomentumLongSignal(X,W):-UpTrend(X,W),WindowReturn_GE_0p03(X,W),VolumeRatio20_GE_1p0(X,W)",
+    "operators": [],
+    "source_order": 8
+  },
+  "R_SECTOR_001": {
+    "group": "layered",
+    "head": "SectorRally",
+    "source": "SectorRally(S,W):-SectorReturn_GE_0p02(S,W)",
+    "operators": [],
+    "source_order": 9
+  },
+  "R_SECTOR_002": {
+    "group": "layered",
+    "head": "SectorDrop",
+    "source": "SectorDrop(S,W):-SectorReturn_LE_m0p02(S,W)",
+    "operators": [],
+    "source_order": 10
+  },
+  "R_SECTOR_003": {
+    "group": "layered",
+    "head": "ConsistentUp",
+    "source": "ConsistentUp(X,S,W):-BelongsToSector(X,S,W),SectorRally(S,W),WindowReturn_GT_0(X,W)",
+    "operators": [],
+    "source_order": 11
+  },
+  "R_SECTOR_004": {
+    "group": "layered",
+    "head": "ConsistentDown",
+    "source": "ConsistentDown(X,S,W):-BelongsToSector(X,S,W),SectorDrop(S,W),WindowReturn_LT_0(X,W)",
+    "operators": [],
+    "source_order": 12
+  },
+  "R_SECTOR_005": {
+    "group": "layered",
+    "head": "DivergentStock",
+    "source": "DivergentStock(X,S,W):-BelongsToSector(X,S,W),SectorRally(S,W),RelativeReturn_LE_m0p02(X,S,W)",
+    "operators": [],
+    "source_order": 13
+  },
+  "R_SECTOR_006": {
+    "group": "layered",
+    "head": "DivergentStock",
+    "source": "DivergentStock(X,S,W):-BelongsToSector(X,S,W),SectorDrop(S,W),RelativeReturn_GE_0p02(X,S,W)",
+    "operators": [],
+    "source_order": 14
+  },
+  "BT1": {
+    "group": "layered",
+    "head": "AnyAboveAfterActiveVolume",
+    "source": "AnyAboveAfterActiveVolume(X,W):-VolumeRatio20_GE_1p0(X,W),Diamondplus[1,5]MA5AboveMA20(X,W)",
+    "operators": [
+      "Diamondplus"
+    ],
+    "source_order": 15
+  },
+  "BT2": {
+    "group": "layered",
+    "head": "MAAboveLastFive",
+    "source": "MAAboveLastFive(X,W):-MA5AboveMA20(X,W),Boxminus[1,4]MA5AboveMA20Step(X,W)",
+    "operators": [
+      "Boxminus"
+    ],
+    "source_order": 16
+  },
+  "BT3": {
+    "group": "layered",
+    "head": "AllAboveAfterActiveVolume",
+    "source": "AllAboveAfterActiveVolume(X,W):-VolumeRatio20_GE_1p0(X,W),Boxplus[1,5]MA5AboveMA20Step(X,W)",
+    "operators": [
+      "Boxplus"
+    ],
+    "source_order": 17
+  },
+  "BT4": {
+    "group": "layered",
+    "head": "MAAboveSinceVolume",
+    "source": "MAAboveSinceVolume(X,W):-MA5AboveMA20(X,W),MA5AboveMA20Step(X,W)Since[1,5]VolumeRatio20_GE_1p0(X,W)",
+    "operators": [
+      "Since"
+    ],
+    "source_order": 18
+  },
+  "BT5": {
+    "group": "layered",
+    "head": "ActiveVolumeUntilMAAbove",
+    "source": "ActiveVolumeUntilMAAbove(X,W):-MA5BelowMA20(X,W),VolumeRatio20_GE_1p0Step(X,W)Until[1,5]MA5AboveMA20(X,W)",
+    "operators": [
+      "Until"
+    ],
+    "source_order": 19
+  },
+  "R_STATE_101": {
+    "group": "layered",
+    "head": "PersistentUpTrend",
+    "source": "PersistentUpTrend(X,W):-UpTrend(X,W),Diamondminus[1,1]UpTrend(X,W)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 20
+  },
+  "R_STATE_102": {
+    "group": "layered",
+    "head": "PersistentDownTrend",
+    "source": "PersistentDownTrend(X,W):-DownTrend(X,W),Diamondminus[1,1]DownTrend(X,W)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 21
+  },
+  "R_SIGNAL_101": {
+    "group": "layered",
+    "head": "StrongMomentum",
+    "source": "StrongMomentum(X,W):-PersistentUpTrend(X,W),MomentumLongSignal(X,W)",
+    "operators": [],
+    "source_order": 22
+  },
+  "R_SECTOR_101": {
+    "group": "layered",
+    "head": "SectorSupportedTrend",
+    "source": "SectorSupportedTrend(X,S,W):-ConsistentUp(X,S,W),PersistentUpTrend(X,W)",
+    "operators": [],
+    "source_order": 23
+  },
+  "R_RISK_101": {
+    "group": "layered",
+    "head": "ElevatedRisk",
+    "source": "ElevatedRisk(X,W):-RiskState(X,W),PersistentDownTrend(X,W)",
+    "operators": [],
+    "source_order": 24
+  },
+  "R_SIGNAL_102": {
+    "group": "layered",
+    "head": "RecoveryCandidate",
+    "source": "RecoveryCandidate(X,W):-GoldenCross(X,W),Diamondminus[1,1]ElevatedRisk(X,W)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 25
+  },
+  "MH1": {
+    "group": "layered",
+    "head": "DeathCrossAfterGolden",
+    "source": "DeathCrossAfterGolden(X,W):-DeathCross(X,W),Diamondminus[1,5]GoldenCross(X,W)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 26
+  },
+  "MH2": {
+    "group": "layered",
+    "head": "SectorDropBeforeDeathCross",
+    "source": "SectorDropBeforeDeathCross(X,S,W):-BelongsToSector(X,S,W),SectorDrop(S,W),MAAboveLastFive(X,W),Diamondplus[1,5]DeathCross(X,W)",
+    "operators": [
+      "Diamondplus"
+    ],
+    "source_order": 27
+  },
+  "MH3": {
+    "group": "layered",
+    "head": "GoldenCrossAfterFiveBelow",
+    "source": "GoldenCrossAfterFiveBelow(X,W):-GoldenCross(X,W),Boxminus[1,5]MA5BelowMA20Step(X,W)",
+    "operators": [
+      "Boxminus"
+    ],
+    "source_order": 28
+  },
+  "MH4": {
+    "group": "layered",
+    "head": "AllAboveAfterGoldenCross",
+    "source": "AllAboveAfterGoldenCross(X,W):-GoldenCross(X,W),Boxplus[1,5]MA5AboveMA20Step(X,W)",
+    "operators": [
+      "Boxplus"
+    ],
+    "source_order": 29
+  },
+  "MH5": {
+    "group": "layered",
+    "head": "CrossOnSustainedVolume",
+    "source": "CrossOnSustainedVolume(X,S,W):-BelongsToSector(X,S,W),GoldenCross(X,W),VolumeRatio20_GE_1p0(X,W),VolumeRatio20_GE_1p0Step(X,W)Since[1,5]SectorRally(S,W)",
+    "operators": [
+      "Since"
+    ],
+    "source_order": 30
+  },
+  "MH6": {
+    "group": "layered",
+    "head": "MAHeldUntilSectorRally",
+    "source": "MAHeldUntilSectorRally(X,S,W):-BelongsToSector(X,S,W),SectorDrop(S,W),MAAboveLastFive(X,W),MA5AboveMA20Step(X,W)Until[1,5]SectorRally(S,W)",
+    "operators": [
+      "Until"
+    ],
+    "source_order": 31
+  },
+  "MH7": {
+    "group": "layered",
+    "head": "ResilientOnSectorDrop",
+    "source": "ResilientOnSectorDrop(X,S,W):-SectorDrop(S,W),DivergentStock(X,S,W),MAAboveSinceVolume(X,W)",
+    "operators": [],
+    "source_order": 32
+  },
+  "R_SIGNAL_201": {
+    "group": "layered",
+    "head": "ConfirmedMomentum",
+    "source": "ConfirmedMomentum(X,S,W):-StrongMomentum(X,W),SectorSupportedTrend(X,S,W)",
+    "operators": [],
+    "source_order": 33
+  },
+  "R_SECTOR_201": {
+    "group": "layered",
+    "head": "SustainedSectorMomentum",
+    "source": "SustainedSectorMomentum(X,S,W):-ConfirmedMomentum(X,S,W),Diamondminus[1,1]ConfirmedMomentum(X,S,W)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 34
+  },
+  "R_RISK_201": {
+    "group": "layered",
+    "head": "CompoundRiskState",
+    "source": "CompoundRiskState(X,W):-ElevatedRisk(X,W),DivergentStock(X,S,W)",
+    "operators": [],
+    "source_order": 35
+  },
+  "R_RISK_202": {
+    "group": "layered",
+    "head": "SectorContagionRisk",
+    "source": "SectorContagionRisk(X,S,W):-CompoundRiskState(X,W),ConsistentDown(X,S,W)",
+    "operators": [],
+    "source_order": 36
+  },
+  "R_RISK_203": {
+    "group": "layered",
+    "head": "DivergenceWarning",
+    "source": "DivergenceWarning(X,S,W):-SectorContagionRisk(X,S,W),DivergentStock(X,S,W)",
+    "operators": [],
+    "source_order": 37
+  },
+  "DP1": {
+    "group": "layered",
+    "head": "GoldenCrossWithFiveBelowAndAbove",
+    "source": "GoldenCrossWithFiveBelowAndAbove(X,W):-GoldenCrossAfterFiveBelow(X,W),AllAboveAfterGoldenCross(X,W)",
+    "operators": [],
+    "source_order": 38
+  },
+  "DP2": {
+    "group": "layered",
+    "head": "DeathCrossAfterRecoveryCandidate",
+    "source": "DeathCrossAfterRecoveryCandidate(X,W):-DeathCross(X,W),Diamondminus[1,5]RecoveryCandidate(X,W)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 39
+  },
+  "DP3": {
+    "group": "layered",
+    "head": "ResilientDropWithMAHold",
+    "source": "ResilientDropWithMAHold(X,S,W):-ResilientOnSectorDrop(X,S,W),MAHeldUntilSectorRally(X,S,W)",
+    "operators": [],
+    "source_order": 40
+  },
+  "R1": {
+    "group": "cross",
+    "head": "CrossEpisode",
+    "source": "CrossEpisode(X,W):-GoldenCross(X,W)",
+    "operators": [],
+    "source_order": 2
+  },
+  "R2": {
+    "group": "cross",
+    "head": "CrossEpisode",
+    "source": "CrossEpisode(X,W):-MA5AboveMA20(X,W),Diamondminus[1,1]CrossEpisode(X,W)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 3
+  },
+  "D1": {
+    "group": "drawdown",
+    "head": "AtClosingPeak",
+    "source": "AtClosingPeak(X,Q,W,N):-FirstCloseInWindow(X,W,K),CloseAt(K,Q,N)",
+    "operators": [],
+    "source_order": 1
+  },
+  "D2": {
+    "group": "drawdown",
+    "head": "AtClosingPeak",
+    "source": "AtClosingPeak(X,Q,W,N):-Diamondminus[1,1]AtClosingPeak(X,P,W,K),CloseAt(K,Q,N),CloseGE(X,P,W)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 2
+  },
+  "D3": {
+    "group": "drawdown",
+    "head": "InDrawdown",
+    "source": "InDrawdown(X,P,W,N):-Diamondminus[1,1]AtClosingPeak(X,P,W,K),CloseAt(K,Q,N),CloseLT(X,P,W)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 3
+  },
+  "D4": {
+    "group": "drawdown",
+    "head": "InDrawdown",
+    "source": "InDrawdown(X,P,W,N):-Diamondminus[1,1]InDrawdown(X,P,W,K),CloseAt(K,Q,N),CloseLT(X,P,W)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 4
+  },
+  "D5": {
+    "group": "drawdown",
+    "head": "DrawdownRecovery",
+    "source": "DrawdownRecovery(X,P,Q,W,N):-Diamondminus[1,1]InDrawdown(X,P,W,K),CloseAt(K,Q,N),CloseGE(X,P,W)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 5
+  },
+  "D6": {
+    "group": "drawdown",
+    "head": "AtClosingPeak",
+    "source": "AtClosingPeak(X,Q,W,N):-DrawdownRecovery(X,P,Q,W,N)",
+    "operators": [],
+    "source_order": 6
+  },
+  "D7": {
+    "group": "drawdown",
+    "head": "AtClosingPeak",
+    "source": "AtClosingPeak(X,P,W,N):-Diamondminus[1,1]AtClosingPeak(X,P,W,K),SuspendedStep(K,N)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 7
+  },
+  "D8": {
+    "group": "drawdown",
+    "head": "InDrawdown",
+    "source": "InDrawdown(X,P,W,N):-Diamondminus[1,1]InDrawdown(X,P,W,K),SuspendedStep(K,N)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 8
+  },
+  "T1": {
+    "group": "tree",
+    "head": "ReachableStockDrop",
+    "source": "ReachableStockDrop(E,X,H):-QueryAnchor(E,X,H),StockDrop(X,H)",
+    "operators": [],
+    "source_order": 1
+  },
+  "T2": {
+    "group": "tree",
+    "head": "ReachableStockDrop",
+    "source": "ReachableStockDrop(E,Y,H):-Diamondminus[1,5]ReachableStockDrop(E,X,H),LinkedStock(X,Y,H),StockDrop(Y,H)",
+    "operators": [
+      "Diamondminus"
+    ],
+    "source_order": 2
+  }
+}

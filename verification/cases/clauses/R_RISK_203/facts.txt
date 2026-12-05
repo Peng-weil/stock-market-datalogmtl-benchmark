@@ -1,0 +1,6 @@
+DivergentStock(apart_x,apart_s,apart_w)@[32,32]
+DivergentStock(positive_x,positive_s,positive_w)@[0,12]
+DivergentStock(skipsectorcontagionrisk_x,skipsectorcontagionrisk_s,skipsectorcontagionrisk_w)@[0,12]
+SectorContagionRisk(apart_x,apart_s,apart_w)@[30,30]
+SectorContagionRisk(positive_x,positive_s,positive_w)@[0,12]
+SectorContagionRisk(skipdivergentstock_x,skipdivergentstock_s,skipdivergentstock_w)@[0,12]

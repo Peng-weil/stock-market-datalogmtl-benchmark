@@ -1,0 +1,6 @@
+HighVolatility(apart_x,apart_w)@[30,30]
+HighVolatility(positive_x,positive_w)@[0,12]
+HighVolatility(skipmaxdrawdown_ge_0p10_x,skipmaxdrawdown_ge_0p10_w)@[0,12]
+MaxDrawdown_GE_0p10(apart_x,apart_w)@[32,32]
+MaxDrawdown_GE_0p10(positive_x,positive_w)@[0,12]
+MaxDrawdown_GE_0p10(skiphighvolatility_x,skiphighvolatility_w)@[0,12]

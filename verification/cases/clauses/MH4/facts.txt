@@ -1,0 +1,6 @@
+GoldenCross(apart_x,apart_w)@[30,30]
+GoldenCross(positive_x,positive_w)@[0,12]
+GoldenCross(skipma5abovema20step_x,skipma5abovema20step_w)@[0,12]
+MA5AboveMA20Step(apart_x,apart_w)@[30,30]
+MA5AboveMA20Step(positive_x,positive_w)@[0,12]
+MA5AboveMA20Step(skipgoldencross_x,skipgoldencross_w)@[0,12]

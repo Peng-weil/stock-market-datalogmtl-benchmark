@@ -1,0 +1,6 @@
+DeathCross(apart_x,apart_w)@[30,30]
+DeathCross(positive_x,positive_w)@[0,12]
+DeathCross(skiprecoverycandidate_x,skiprecoverycandidate_w)@[0,12]
+RecoveryCandidate(apart_x,apart_w)@[30,30]
+RecoveryCandidate(positive_x,positive_w)@[0,12]
+RecoveryCandidate(skipdeathcross_x,skipdeathcross_w)@[0,12]

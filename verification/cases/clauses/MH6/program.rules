@@ -1,0 +1,1 @@
+AuditResult(X,S,W):-BelongsToSector(X,S,W),SectorDrop(S,W),MAAboveLastFive(X,W),MA5AboveMA20Step(X,W)Until[1,5]SectorRally(S,W)

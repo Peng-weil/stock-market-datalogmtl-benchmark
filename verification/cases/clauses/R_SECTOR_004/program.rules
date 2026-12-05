@@ -1,0 +1,1 @@
+AuditResult(X,S,W):-BelongsToSector(X,S,W),SectorDrop(S,W),WindowReturn_LT_0(X,W)

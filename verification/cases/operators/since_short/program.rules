@@ -1,0 +1,1 @@
+Answer(X):-Held(X)Since[1,5]Event(X)

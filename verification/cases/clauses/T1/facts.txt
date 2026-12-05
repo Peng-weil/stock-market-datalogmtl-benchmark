@@ -1,0 +1,6 @@
+QueryAnchor(apart_e,apart_x,apart_h)@[30,30]
+QueryAnchor(positive_e,positive_x,positive_h)@[0,12]
+QueryAnchor(skipstockdrop_e,skipstockdrop_x,skipstockdrop_h)@[0,12]
+StockDrop(apart_x,apart_h)@[32,32]
+StockDrop(positive_x,positive_h)@[0,12]
+StockDrop(skipqueryanchor_x,skipqueryanchor_h)@[0,12]

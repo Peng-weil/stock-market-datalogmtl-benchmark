@@ -1,0 +1,398 @@
+{
+  "status": "passed",
+  "queries_compared": 12671,
+  "artifacts": {
+    "0001": {
+      "layered": {
+        "queries": 11079,
+        "true": 346,
+        "false": 10733,
+        "unassessable_queries": 0,
+        "derived_intervals": 1356,
+        "numeric_sources": 6531,
+        "raw_linked_atoms": 1547
+      },
+      "cross": {
+        "queries": 576,
+        "true": 10,
+        "false": 566,
+        "unassessable_queries": 0,
+        "derived_intervals": 35,
+        "raw_linked_atoms": 574
+      },
+      "drawdown": {
+        "queries": 736,
+        "true": 156,
+        "false": 580,
+        "unassessable_queries": 20,
+        "derived_intervals": 567,
+        "raw_linked_atoms": 2652
+      },
+      "tree": {
+        "queries": 280,
+        "true": 37,
+        "false": 243,
+        "unassessable_queries": 0,
+        "derived_intervals": 452,
+        "raw_linked_atoms": 278
+      }
+    }
+  },
+  "freeze_sha256": "144bf2636daf80298351de275a06b0af2ccc1096fa76d585f9d7e5b0329aa2b4",
+  "hand_cases": 14,
+  "case_details": [
+    {
+      "case": 1,
+      "group": "layered",
+      "predicate": "GoldenCross",
+      "stock": "DEMO-01",
+      "date": "2032-04-28",
+      "peak": null,
+      "close": null,
+      "anchor_date": null,
+      "engine_arguments": [
+        "S44454d4f2d3031",
+        "WS44454d4f2d3031_20320419_20320512"
+      ],
+      "step": 7,
+      "expected": false,
+      "from_closure": false,
+      "from_independent_prices": false,
+      "basis": "MA5 101.4 < MA20 103.35"
+    },
+    {
+      "case": 2,
+      "group": "layered",
+      "predicate": "GoldenCross",
+      "stock": "DEMO-01",
+      "date": "2032-04-29",
+      "peak": null,
+      "close": null,
+      "anchor_date": null,
+      "engine_arguments": [
+        "S44454d4f2d3031",
+        "WS44454d4f2d3031_20320419_20320512"
+      ],
+      "step": 8,
+      "expected": true,
+      "from_closure": true,
+      "from_independent_prices": true,
+      "basis": "MA5 106.6 > MA20 103.9 following a strictly below day"
+    },
+    {
+      "case": 3,
+      "group": "layered",
+      "predicate": "GoldenCross",
+      "stock": "DEMO-01",
+      "date": "2032-04-30",
+      "peak": null,
+      "close": null,
+      "anchor_date": null,
+      "engine_arguments": [
+        "S44454d4f2d3031",
+        "WS44454d4f2d3031_20320419_20320512"
+      ],
+      "step": 9,
+      "expected": false,
+      "from_closure": false,
+      "from_independent_prices": false,
+      "basis": "MA5 exceeded MA20 on both days"
+    },
+    {
+      "case": 4,
+      "group": "layered",
+      "predicate": "DeathCross",
+      "stock": "DEMO-01",
+      "date": "2032-05-11",
+      "peak": null,
+      "close": null,
+      "anchor_date": null,
+      "engine_arguments": [
+        "S44454d4f2d3031",
+        "WS44454d4f2d3031_20320419_20320512"
+      ],
+      "step": 16,
+      "expected": true,
+      "from_closure": true,
+      "from_independent_prices": true,
+      "basis": "MA5 101.6 < MA20 105.2 following 107.8 > 105.9"
+    },
+    {
+      "case": 5,
+      "group": "cross",
+      "predicate": "CrossEpisode",
+      "stock": "DEMO-01",
+      "date": "2032-04-28",
+      "peak": null,
+      "close": null,
+      "anchor_date": null,
+      "engine_arguments": [
+        "S44454d4f2d3031",
+        "WS44454d4f2d3031_20320419_20320512"
+      ],
+      "step": 7,
+      "expected": false,
+      "from_closure": false,
+      "from_independent_prices": false,
+      "basis": "No earlier cross in this window"
+    },
+    {
+      "case": 6,
+      "group": "cross",
+      "predicate": "CrossEpisode",
+      "stock": "DEMO-01",
+      "date": "2032-04-29",
+      "peak": null,
+      "close": null,
+      "anchor_date": null,
+      "engine_arguments": [
+        "S44454d4f2d3031",
+        "WS44454d4f2d3031_20320419_20320512"
+      ],
+      "step": 8,
+      "expected": true,
+      "from_closure": true,
+      "from_independent_prices": true,
+      "basis": "Start of the episode"
+    },
+    {
+      "case": 7,
+      "group": "cross",
+      "predicate": "CrossEpisode",
+      "stock": "DEMO-01",
+      "date": "2032-05-10",
+      "peak": null,
+      "close": null,
+      "anchor_date": null,
+      "engine_arguments": [
+        "S44454d4f2d3031",
+        "WS44454d4f2d3031_20320419_20320512"
+      ],
+      "step": 15,
+      "expected": true,
+      "from_closure": true,
+      "from_independent_prices": true,
+      "basis": "Every session since April 29 had MA5 above MA20"
+    },
+    {
+      "case": 8,
+      "group": "cross",
+      "predicate": "CrossEpisode",
+      "stock": "DEMO-01",
+      "date": "2032-05-11",
+      "peak": null,
+      "close": null,
+      "anchor_date": null,
+      "engine_arguments": [
+        "S44454d4f2d3031",
+        "WS44454d4f2d3031_20320419_20320512"
+      ],
+      "step": 16,
+      "expected": false,
+      "from_closure": false,
+      "from_independent_prices": false,
+      "basis": "First day after the episode with MA5 below MA20"
+    },
+    {
+      "case": 9,
+      "group": "drawdown",
+      "predicate": "DrawdownRecovery",
+      "stock": "DEMO-01",
+      "date": "2032-04-23",
+      "peak": "99",
+      "close": "95",
+      "anchor_date": null,
+      "engine_arguments": [
+        "S44454d4f2d3031",
+        "v99",
+        "v95",
+        "WS44454d4f2d3031_20320419_20320512",
+        "kS44454d4f2d3031_WS44454d4f2d3031_20320419_20320512_5"
+      ],
+      "step": 4,
+      "expected": false,
+      "from_closure": false,
+      "from_independent_prices": false,
+      "basis": "95 is below the window's first closing peak 99"
+    },
+    {
+      "case": 10,
+      "group": "drawdown",
+      "predicate": "DrawdownRecovery",
+      "stock": "DEMO-01",
+      "date": "2032-04-26",
+      "peak": "99",
+      "close": "99",
+      "anchor_date": null,
+      "engine_arguments": [
+        "S44454d4f2d3031",
+        "v99",
+        "v99",
+        "WS44454d4f2d3031_20320419_20320512",
+        "kS44454d4f2d3031_WS44454d4f2d3031_20320419_20320512_6"
+      ],
+      "step": 5,
+      "expected": true,
+      "from_closure": true,
+      "from_independent_prices": true,
+      "basis": "The drop from 99 to 95 is first recovered at exactly 99"
+    },
+    {
+      "case": 11,
+      "group": "drawdown",
+      "predicate": "DrawdownRecovery",
+      "stock": "DEMO-01",
+      "date": "2032-04-26",
+      "peak": "98",
+      "close": "99",
+      "anchor_date": null,
+      "engine_arguments": [
+        "S44454d4f2d3031",
+        "v98",
+        "v99",
+        "WS44454d4f2d3031_20320419_20320512",
+        "kS44454d4f2d3031_WS44454d4f2d3031_20320419_20320512_6"
+      ],
+      "step": 5,
+      "expected": false,
+      "from_closure": false,
+      "from_independent_prices": false,
+      "basis": "The price crossed 98 but the original peak is 99"
+    },
+    {
+      "case": 12,
+      "group": "drawdown",
+      "predicate": "DrawdownRecovery",
+      "stock": "DEMO-01",
+      "date": "2032-04-27",
+      "peak": "99",
+      "close": "105",
+      "anchor_date": null,
+      "engine_arguments": [
+        "S44454d4f2d3031",
+        "v99",
+        "v105",
+        "WS44454d4f2d3031_20320419_20320512",
+        "kS44454d4f2d3031_WS44454d4f2d3031_20320419_20320512_7"
+      ],
+      "step": 6,
+      "expected": false,
+      "from_closure": false,
+      "from_independent_prices": false,
+      "basis": "Yesterday already recovered and today sets a new high"
+    },
+    {
+      "case": 13,
+      "group": "tree",
+      "predicate": "ReachableStockDrop",
+      "stock": "DEMO-01",
+      "date": "2032-05-04",
+      "peak": null,
+      "close": null,
+      "anchor_date": "2032-05-04",
+      "engine_arguments": [
+        "eS44454d4f2d3031D20320504",
+        "S44454d4f2d3031",
+        "hb1ed9773da54be9fd07d_20320419_20320512"
+      ],
+      "step": 11,
+      "expected": true,
+      "from_closure": true,
+      "from_independent_prices": true,
+      "basis": "The stock falls from 126 to 120 and the event reaches itself the same day"
+    },
+    {
+      "case": 14,
+      "group": "tree",
+      "predicate": "ReachableStockDrop",
+      "stock": "DEMO-01",
+      "date": "2032-05-05",
+      "peak": null,
+      "close": null,
+      "anchor_date": "2032-05-04",
+      "engine_arguments": [
+        "eS44454d4f2d3031D20320504",
+        "S44454d4f2d3031",
+        "hb1ed9773da54be9fd07d_20320419_20320512"
+      ],
+      "step": 12,
+      "expected": false,
+      "from_closure": false,
+      "from_independent_prices": false,
+      "basis": "Returning to the same stock takes at least two edges with strictly increasing dates"
+    }
+  ],
+  "independent_tree_edges": 31,
+  "windows": {
+    "0001": {
+      "layered": {
+        "heads": 38,
+        "positive_heads": [
+          "ActiveVolumeUntilMAAbove",
+          "AllAboveAfterActiveVolume",
+          "AllAboveAfterGoldenCross",
+          "AnyAboveAfterActiveVolume",
+          "ConsistentDown",
+          "ConsistentUp",
+          "DeathCross",
+          "DeathCrossAfterGolden",
+          "DivergentStock",
+          "DownTrend",
+          "ElevatedRisk",
+          "GoldenCross",
+          "GoldenCrossAfterFiveBelow",
+          "GoldenCrossWithFiveBelowAndAbove",
+          "HighVolatility",
+          "MAAboveLastFive",
+          "MAAboveSinceVolume",
+          "MAHeldUntilSectorRally",
+          "PersistentDownTrend",
+          "PersistentUpTrend",
+          "RecoveryCandidate",
+          "ResilientOnSectorDrop",
+          "RiskState",
+          "SectorDrop",
+          "SectorDropBeforeDeathCross",
+          "SectorRally",
+          "UpTrend"
+        ],
+        "heads_without_positive": [
+          "CompoundRiskState",
+          "ConfirmedMomentum",
+          "CrossOnSustainedVolume",
+          "DeathCrossAfterRecoveryCandidate",
+          "DivergenceWarning",
+          "MomentumLongSignal",
+          "ResilientDropWithMAHold",
+          "SectorContagionRisk",
+          "SectorSupportedTrend",
+          "StrongMomentum",
+          "SustainedSectorMomentum"
+        ],
+        "intervals": 1356,
+        "queries_compared": 11079
+      },
+      "cross": {
+        "derived_points": {
+          "CrossEpisode": 28,
+          "GoldenCross": 7
+        },
+        "queries_compared": 576
+      },
+      "drawdown": {
+        "derived_points": {
+          "AtClosingPeak": 54,
+          "InDrawdown": 506,
+          "DrawdownRecovery": 7
+        },
+        "queries_compared": 736
+      },
+      "tree": {
+        "derived_points": {
+          "ReachableStockDrop": 452
+        },
+        "queries_compared": 280
+      }
+    }
+  }
+}

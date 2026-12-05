@@ -1,0 +1,6 @@
+MA5AboveMA20(apart_x,apart_w)@[30,30]
+MA5AboveMA20(positive_x,positive_w)@[0,12]
+MA5AboveMA20(skipma5belowma20_x,skipma5belowma20_w)@[0,12]
+MA5BelowMA20(apart_x,apart_w)@[30,30]
+MA5BelowMA20(positive_x,positive_w)@[0,12]
+MA5BelowMA20(skipma5abovema20_x,skipma5abovema20_w)@[0,12]

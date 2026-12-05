@@ -1,0 +1,6 @@
+DivergentStock(apart_x,apart_s,apart_w)@[32,32]
+DivergentStock(positive_x,positive_s,positive_w)@[0,12]
+DivergentStock(skipelevatedrisk_x,skipelevatedrisk_s,skipelevatedrisk_w)@[0,12]
+ElevatedRisk(apart_x,apart_w)@[30,30]
+ElevatedRisk(positive_x,positive_w)@[0,12]
+ElevatedRisk(skipdivergentstock_x,skipdivergentstock_w)@[0,12]

@@ -1,0 +1,6 @@
+DeathCross(apart_x,apart_w)@[30,30]
+DeathCross(positive_x,positive_w)@[0,12]
+DeathCross(skipgoldencross_x,skipgoldencross_w)@[0,12]
+GoldenCross(apart_x,apart_w)@[30,30]
+GoldenCross(positive_x,positive_w)@[0,12]
+GoldenCross(skipdeathcross_x,skipdeathcross_w)@[0,12]

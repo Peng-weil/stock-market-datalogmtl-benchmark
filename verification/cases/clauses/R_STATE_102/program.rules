@@ -1,0 +1,1 @@
+AuditResult(X,W):-DownTrend(X,W),Diamondminus[1,1]DownTrend(X,W)

@@ -1,0 +1,1 @@
+AuditResult(X,P,Q,W,N):-Diamondminus[1,1]InDrawdown(X,P,W,K),CloseAt(K,Q,N),CloseGE(X,P,W)

@@ -1,0 +1,57 @@
+
+% R_STATE_001
+UpTrend(X,W):-MA5AboveMA20(X,W),WindowReturn_GT_0(X,W)
+
+% R_STATE_002
+DownTrend(X,W):-MA5BelowMA20(X,W),WindowReturn_LT_0(X,W)
+
+% R_RISK_001
+HighVolatility(X,W):-WindowVolatility_GE_0p03(X,W)
+
+% R_RISK_002
+RiskState(X,W):-HighVolatility(X,W),MaxDrawdown_GE_0p10(X,W)
+
+% R_RISK_003
+RiskState(X,W):-HighVolatility(X,W),WindowReturn_LE_m0p05(X,W)
+
+% R_SIGNAL_001
+GoldenCross(X,W):-MA5AboveMA20(X,W),Diamondminus[1,1]MA5BelowMA20(X,W)
+
+% R_SIGNAL_002
+DeathCross(X,W):-MA5BelowMA20(X,W),Diamondminus[1,1]MA5AboveMA20(X,W)
+
+% R_SIGNAL_003
+MomentumLongSignal(X,W):-UpTrend(X,W),WindowReturn_GE_0p03(X,W),VolumeRatio20_GE_1p0(X,W)
+
+% R_SECTOR_001
+SectorRally(S,W):-SectorReturn_GE_0p02(S,W)
+
+% R_SECTOR_002
+SectorDrop(S,W):-SectorReturn_LE_m0p02(S,W)
+
+% R_SECTOR_003
+ConsistentUp(X,S,W):-BelongsToSector(X,S,W),SectorRally(S,W),WindowReturn_GT_0(X,W)
+
+% R_SECTOR_004
+ConsistentDown(X,S,W):-BelongsToSector(X,S,W),SectorDrop(S,W),WindowReturn_LT_0(X,W)
+
+% R_SECTOR_005
+DivergentStock(X,S,W):-BelongsToSector(X,S,W),SectorRally(S,W),RelativeReturn_LE_m0p02(X,S,W)
+
+% R_SECTOR_006
+DivergentStock(X,S,W):-BelongsToSector(X,S,W),SectorDrop(S,W),RelativeReturn_GE_0p02(X,S,W)
+
+% BT1
+AnyAboveAfterActiveVolume(X,W):-VolumeRatio20_GE_1p0(X,W),Diamondplus[1,5]MA5AboveMA20(X,W)
+
+% BT2
+MAAboveLastFive(X,W):-MA5AboveMA20(X,W),Boxminus[1,4]MA5AboveMA20Step(X,W)
+
+% BT3
+AllAboveAfterActiveVolume(X,W):-VolumeRatio20_GE_1p0(X,W),Boxplus[1,5]MA5AboveMA20Step(X,W)
+
+% BT4
+MAAboveSinceVolume(X,W):-MA5AboveMA20(X,W),MA5AboveMA20Step(X,W)Since[1,5]VolumeRatio20_GE_1p0(X,W)
+
+% BT5
+ActiveVolumeUntilMAAbove(X,W):-MA5BelowMA20(X,W),VolumeRatio20_GE_1p0Step(X,W)Until[1,5]MA5AboveMA20(X,W)

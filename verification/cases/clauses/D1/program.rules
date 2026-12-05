@@ -1,0 +1,1 @@
+AuditResult(X,Q,W,N):-FirstCloseInWindow(X,W,K),CloseAt(K,Q,N)

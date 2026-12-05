@@ -1,0 +1,1 @@
+AuditResult(X,S,W):-BelongsToSector(X,S,W),SectorRally(S,W),RelativeReturn_LE_m0p02(X,S,W)

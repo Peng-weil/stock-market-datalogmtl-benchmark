@@ -1,0 +1,1 @@
+AuditResult(X,W):-HighVolatility(X,W),MaxDrawdown_GE_0p10(X,W)

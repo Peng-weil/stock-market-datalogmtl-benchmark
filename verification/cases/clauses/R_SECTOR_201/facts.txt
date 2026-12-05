@@ -1,0 +1,2 @@
+ConfirmedMomentum(apart_x,apart_s,apart_w)@[30,30]
+ConfirmedMomentum(positive_x,positive_s,positive_w)@[0,12]

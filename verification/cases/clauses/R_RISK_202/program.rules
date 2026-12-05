@@ -1,0 +1,1 @@
+AuditResult(X,S,W):-CompoundRiskState(X,W),ConsistentDown(X,S,W)

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite this archived benchmark software version."
+type: software
+title: "A Benchmark for DatalogMTL Reasoning over Stock Market Knowledge Graphs"
+version: 1.0.0
+date-released: 2026-12-05
+doi: 10.5281/zenodo.24855125
+url: "https://github.com/Peng-weil/stock-market-datalogmtl-benchmark"
+repository-code: "https://github.com/Peng-weil/stock-market-datalogmtl-benchmark"
+license:
+  - MIT
+  - CC-BY-4.0
+authors:
+  - family-names: Peng
+    given-names: Wei
+    affiliation: "School of Computer Science, Shanghai Jiao Tong University"
+    orcid: "https://orcid.org/0009-0008-0896-3975"
+  - family-names: Liu
+    given-names: Junze
+    affiliation: "School of Computer Science, Shanghai Jiao Tong University"
+  - family-names: Zhu
+    given-names: Yiteng
+    affiliation: "School of Computer Science, Shanghai Jiao Tong University"
+  - family-names: Ni
+    given-names: Zhaoxu
+    affiliation: "Shanghai Jiao Tong University; Chinese Aeronautical Radio Electronics Research Institute"
+  - family-names: Shen
+    given-names: Bingqing
+    affiliation: "Department of Data Science and Big Data Technology, Shanghai International Studies University"
+  - family-names: Hu
+    given-names: Pan
+    affiliation: "School of Computer Science, Shanghai Jiao Tong University"
