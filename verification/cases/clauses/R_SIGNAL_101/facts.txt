@@ -1,0 +1,6 @@
+MomentumLongSignal(apart_x,apart_w)@[32,32]
+MomentumLongSignal(positive_x,positive_w)@[0,12]
+MomentumLongSignal(skippersistentuptrend_x,skippersistentuptrend_w)@[0,12]
+PersistentUpTrend(apart_x,apart_w)@[30,30]
+PersistentUpTrend(positive_x,positive_w)@[0,12]
+PersistentUpTrend(skipmomentumlongsignal_x,skipmomentumlongsignal_w)@[0,12]

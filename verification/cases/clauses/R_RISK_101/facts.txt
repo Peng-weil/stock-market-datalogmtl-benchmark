@@ -1,0 +1,6 @@
+PersistentDownTrend(apart_x,apart_w)@[32,32]
+PersistentDownTrend(positive_x,positive_w)@[0,12]
+PersistentDownTrend(skipriskstate_x,skipriskstate_w)@[0,12]
+RiskState(apart_x,apart_w)@[30,30]
+RiskState(positive_x,positive_w)@[0,12]
+RiskState(skippersistentdowntrend_x,skippersistentdowntrend_w)@[0,12]

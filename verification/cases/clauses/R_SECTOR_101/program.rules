@@ -1,0 +1,1 @@
+AuditResult(X,S,W):-ConsistentUp(X,S,W),PersistentUpTrend(X,W)

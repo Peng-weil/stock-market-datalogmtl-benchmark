@@ -1,0 +1,1 @@
+AuditResult(X,W):-MA5AboveMA20(X,W),WindowReturn_GT_0(X,W)

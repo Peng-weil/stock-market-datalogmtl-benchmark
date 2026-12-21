@@ -1,0 +1,1 @@
+AuditResult(X,W):-MA5AboveMA20(X,W),Boxminus[1,4]MA5AboveMA20Step(X,W)

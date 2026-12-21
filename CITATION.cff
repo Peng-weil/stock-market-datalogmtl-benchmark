@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this archived benchmark software version.
+  Pan Hu is the corresponding author.
+type: software
+title: "A Benchmark for DatalogMTL Reasoning over Stock Market Knowledge Graphs"
+version: 1.0.0
+date-released: 2026-12-05
+doi: 10.5281/zenodo.24855125
+url: "https://github.com/Peng-weil/stock-market-datalogmtl-benchmark"
+repository-code: "https://github.com/Peng-weil/stock-market-datalogmtl-benchmark"
+license:
+  - MIT
+  - CC-BY-4.0
+authors:
+  - family-names: Peng
+    given-names: Wei
+    affiliation: "School of Computer Science, Shanghai Jiao Tong University"
+    orcid: "https://orcid.org/0009-0008-0896-3975"
+  - family-names: Zuo
+    given-names: Chenyu
+    affiliation: "Faculty of Life Sciences, University College London"
+  - family-names: Ni
+    given-names: Zhaoxu
+    affiliation: "School of Computer Science, Shanghai Jiao Tong University; Chinese Aeronautical Radio Electronics Research Institute"
+  - family-names: Liu
+    given-names: Junze
+    affiliation: "School of Computer Science, Shanghai Jiao Tong University"
+  - family-names: Zhu
+    given-names: Yiteng
+    affiliation: "School of Computer Science, Shanghai Jiao Tong University"
+  - family-names: Chen
+    given-names: Dingqi
+    affiliation: "School of Computer Science, Shanghai Jiao Tong University"
+  - family-names: Li
+    given-names: Yushan
+    affiliation: "School of Computer Science, Shanghai Jiao Tong University"
+  - family-names: Shen
+    given-names: Bingqing
+    affiliation: "Department of Data Science & Big Data Technology, Shanghai International Studies University"
+  - family-names: Hu
+    given-names: Pan
+    affiliation: "School of Computer Science, Shanghai Jiao Tong University"
+contact:
+  - family-names: Hu
+    given-names: Pan
+    email: "pan.hu@sjtu.edu.cn"

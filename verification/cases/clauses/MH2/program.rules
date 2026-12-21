@@ -1,0 +1,1 @@
+AuditResult(X,S,W):-BelongsToSector(X,S,W),SectorDrop(S,W),MAAboveLastFive(X,W),Diamondplus[1,5]DeathCross(X,W)

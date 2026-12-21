@@ -1,0 +1,24 @@
+
+% R_SIGNAL_201
+ConfirmedMomentum(X,S,W):-StrongMomentum(X,W),SectorSupportedTrend(X,S,W)
+
+% R_SECTOR_201
+SustainedSectorMomentum(X,S,W):-ConfirmedMomentum(X,S,W),Diamondminus[1,1]ConfirmedMomentum(X,S,W)
+
+% R_RISK_201
+CompoundRiskState(X,W):-ElevatedRisk(X,W),DivergentStock(X,S,W)
+
+% R_RISK_202
+SectorContagionRisk(X,S,W):-CompoundRiskState(X,W),ConsistentDown(X,S,W)
+
+% R_RISK_203
+DivergenceWarning(X,S,W):-SectorContagionRisk(X,S,W),DivergentStock(X,S,W)
+
+% DP1
+GoldenCrossWithFiveBelowAndAbove(X,W):-GoldenCrossAfterFiveBelow(X,W),AllAboveAfterGoldenCross(X,W)
+
+% DP2
+DeathCrossAfterRecoveryCandidate(X,W):-DeathCross(X,W),Diamondminus[1,5]RecoveryCandidate(X,W)
+
+% DP3
+ResilientDropWithMAHold(X,S,W):-ResilientOnSectorDrop(X,S,W),MAHeldUntilSectorRally(X,S,W)

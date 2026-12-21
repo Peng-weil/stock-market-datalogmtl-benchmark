@@ -1,0 +1,2 @@
+DownTrend(apart_x,apart_w)@[30,30]
+DownTrend(positive_x,positive_w)@[0,12]

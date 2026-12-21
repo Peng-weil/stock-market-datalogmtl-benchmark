@@ -1,0 +1,15 @@
+include README.md pyproject.toml .gitignore RELEASE-MANIFEST.json
+recursive-include docs *.md *.txt
+recursive-include scripts *.py
+recursive-include tests *.py
+recursive-include examples *.csv *.json *.jsonl *.rules *.py *.md
+recursive-include verification *.txt *.rules *.json
+recursive-include configs *.csv *.json *.toml
+recursive-include measurements *.csv *.json *.md
+recursive-include requirements *.txt
+global-exclude *.py[cod]
+global-exclude __pycache__
+
+include LICENSE CITATION.cff
+recursive-include LICENSES *.txt
+recursive-include third_party *.md *.json *.patch

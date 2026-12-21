@@ -1,0 +1,1 @@
+AuditResult(X,W):-GoldenCrossAfterFiveBelow(X,W),AllAboveAfterGoldenCross(X,W)

@@ -1,0 +1,15 @@
+group,predicate,stock,date,peak,close,anchor_date,expected,basis
+layered,GoldenCross,DEMO-01,2032-04-28,,,,false,MA5 101.4 < MA20 103.35
+layered,GoldenCross,DEMO-01,2032-04-29,,,,true,MA5 106.6 > MA20 103.9 following a strictly below day
+layered,GoldenCross,DEMO-01,2032-04-30,,,,false,MA5 exceeded MA20 on both days
+layered,DeathCross,DEMO-01,2032-05-11,,,,true,MA5 101.6 < MA20 105.2 following 107.8 > 105.9
+cross,CrossEpisode,DEMO-01,2032-04-28,,,,false,No earlier cross in this window
+cross,CrossEpisode,DEMO-01,2032-04-29,,,,true,Start of the episode
+cross,CrossEpisode,DEMO-01,2032-05-10,,,,true,Every session since April 29 had MA5 above MA20
+cross,CrossEpisode,DEMO-01,2032-05-11,,,,false,First day after the episode with MA5 below MA20
+drawdown,DrawdownRecovery,DEMO-01,2032-04-23,99,95,,false,95 is below the window's first closing peak 99
+drawdown,DrawdownRecovery,DEMO-01,2032-04-26,99,99,,true,The drop from 99 to 95 is first recovered at exactly 99
+drawdown,DrawdownRecovery,DEMO-01,2032-04-26,98,99,,false,The price crossed 98 but the original peak is 99
+drawdown,DrawdownRecovery,DEMO-01,2032-04-27,99,105,,false,Yesterday already recovered and today sets a new high
+tree,ReachableStockDrop,DEMO-01,2032-05-04,,,2032-05-04,true,The stock falls from 126 to 120 and the event reaches itself the same day
+tree,ReachableStockDrop,DEMO-01,2032-05-05,,,2032-05-04,false,Returning to the same stock takes at least two edges with strictly increasing dates

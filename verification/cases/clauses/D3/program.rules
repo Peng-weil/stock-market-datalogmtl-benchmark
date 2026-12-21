@@ -1,0 +1,1 @@
+AuditResult(X,P,W,N):-Diamondminus[1,1]AtClosingPeak(X,P,W,K),CloseAt(K,Q,N),CloseLT(X,P,W)

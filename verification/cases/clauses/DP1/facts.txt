@@ -1,0 +1,6 @@
+AllAboveAfterGoldenCross(apart_x,apart_w)@[32,32]
+AllAboveAfterGoldenCross(positive_x,positive_w)@[0,12]
+AllAboveAfterGoldenCross(skipgoldencrossafterfivebelow_x,skipgoldencrossafterfivebelow_w)@[0,12]
+GoldenCrossAfterFiveBelow(apart_x,apart_w)@[30,30]
+GoldenCrossAfterFiveBelow(positive_x,positive_w)@[0,12]
+GoldenCrossAfterFiveBelow(skipallaboveaftergoldencross_x,skipallaboveaftergoldencross_w)@[0,12]

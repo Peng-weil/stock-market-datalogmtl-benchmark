@@ -1,0 +1,52 @@
+--- a/code/DRED_mtl.py
++++ b/code/DRED_mtl.py
+@@ -15,7 +15,13 @@
+ from meteor_reasoner.classes.atom import Atom
+ import copy
+ import math
+-from line_profiler import *
++try:
++    from line_profiler import *
++except ImportError:
++    def profile(func):
++        return func
++from meteor_reasoner.graphutil.temporal_dependency_graph import CycleFinder
++from meteor_reasoner.classes.literal import BinaryLiteral
+ 
+ 
+ def gcd(a, b):
+@@ -838,3 +844,5 @@
+ 
+     
+     
++
++
+--- a/code/count_exp.py
++++ b/code/count_exp.py
+@@ -166,15 +166,11 @@
+ print(f"Naive approach with E_plus starting")
+ 
+ 
+-CR_2_test_file_path = cr_pickle_path
+-if os.path.exists(CR_2_test_file_path):
+-    with open(CR_2_test_file_path, 'rb') as f:
+-        I_2_test, common_2_test, varrho_left_2_test, left_period_2_test, left_len_2_test, varrho_right_2_test, right_period_2_test, right_len_2_test = dill.load(f)
+-tmp_D = defaultdict(lambda: defaultdict(list))
+-tmp_D["A"][tuple([Term("mike")])] = [Interval(3, 4, False, False), Interval(6, 10, True, True)]
+-CR_2_test = CanonicalRepresentation(tmp_D, program)
++E_2_test = dataset_union(E_2_pre, E_plus_1)
++coalescing_d(E_2_test)
++CR_2_test = CanonicalRepresentation(E_2_test, program)
+ CR_2_test.initilization()
+-CR_2_test.D = copy.deepcopy(I_2_test)
++I_2_test, common_2_test, varrho_left_2_test, left_period_2_test, left_len_2_test, varrho_right_2_test, right_period_2_test, right_len_2_test = find_periods(CR_2_test)
+ 
+ CR_2_test_facts_num = count_facts(CR_2_test.D)
+ print("CR_2 facts num:", CR_2_facts_num)
+@@ -195,4 +191,4 @@
+     if output_file.stat().st_size == 0:
+         writer.writerow(["Dataset", "Type", "Scale", "CR_1_facts_num", "CR_1_test_facts_num", "CR_2_facts_num", "CR_2_test_facts_num"])
+     
+-    writer.writerow([dataset_name, type, scale, CR_1_facts_num, CR_1_test_facts_num, CR_2_facts_num, CR_2_test_facts_num])
+\ No newline at end of file
++    writer.writerow([dataset_name, type, scale, CR_1_facts_num, CR_1_test_facts_num, CR_2_facts_num, CR_2_test_facts_num])

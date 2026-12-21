@@ -1,0 +1,6 @@
+ElevatedRisk(apart_x,apart_w)@[30,30]
+ElevatedRisk(positive_x,positive_w)@[0,12]
+ElevatedRisk(skipgoldencross_x,skipgoldencross_w)@[0,12]
+GoldenCross(apart_x,apart_w)@[30,30]
+GoldenCross(positive_x,positive_w)@[0,12]
+GoldenCross(skipelevatedrisk_x,skipelevatedrisk_w)@[0,12]

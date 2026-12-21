@@ -1,0 +1,6 @@
+MA5AboveMA20(s,w)@[1,1]
+MA5AboveMA20(s,w)@[2,2]
+MA5AboveMA20(s,w)@[4,4]
+MA5AboveMA20(s,w)@[6,6]
+MA5BelowMA20(s,w)@[0,0]
+MA5BelowMA20(s,w)@[5,5]

@@ -1,0 +1,5 @@
+CrossEpisode(s,w)@[1,1]
+CrossEpisode(s,w)@[2,2]
+CrossEpisode(s,w)@[6,6]
+GoldenCross(s,w)@[1,1]
+GoldenCross(s,w)@[6,6]

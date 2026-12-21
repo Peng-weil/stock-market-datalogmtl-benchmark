@@ -1,0 +1,6 @@
+MA5BelowMA20(apart_x,apart_w)@[30,30]
+MA5BelowMA20(positive_x,positive_w)@[0,12]
+MA5BelowMA20(skipwindowreturn_lt_0_x,skipwindowreturn_lt_0_w)@[0,12]
+WindowReturn_LT_0(apart_x,apart_w)@[32,32]
+WindowReturn_LT_0(positive_x,positive_w)@[0,12]
+WindowReturn_LT_0(skipma5belowma20_x,skipma5belowma20_w)@[0,12]

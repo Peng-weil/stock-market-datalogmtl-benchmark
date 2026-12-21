@@ -1,0 +1,16 @@
+% D1
+AtClosingPeak(X,Q,W,N) :- FirstCloseInWindow(X,W,K), CloseAt(K,Q,N).
+% D2
+AtClosingPeak(X,Q,W,N) :- Diamondminus[1,1]AtClosingPeak(X,P,W,K), CloseAt(K,Q,N), CloseGE(X,P,W).
+% D3
+InDrawdown(X,P,W,N) :- Diamondminus[1,1]AtClosingPeak(X,P,W,K), CloseAt(K,Q,N), CloseLT(X,P,W).
+% D4
+InDrawdown(X,P,W,N) :- Diamondminus[1,1]InDrawdown(X,P,W,K), CloseAt(K,Q,N), CloseLT(X,P,W).
+% D5
+DrawdownRecovery(X,P,Q,W,N) :- Diamondminus[1,1]InDrawdown(X,P,W,K), CloseAt(K,Q,N), CloseGE(X,P,W).
+% D6
+AtClosingPeak(X,Q,W,N) :- DrawdownRecovery(X,P,Q,W,N).
+% M1
+AtClosingPeak(X,P,W,N) :- Diamondminus[1,1]AtClosingPeak(X,P,W,K), SuspendedStep(K,N).
+% M2
+InDrawdown(X,P,W,N) :- Diamondminus[1,1]InDrawdown(X,P,W,K), SuspendedStep(K,N).

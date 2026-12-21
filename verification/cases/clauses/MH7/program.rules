@@ -1,0 +1,1 @@
+AuditResult(X,S,W):-SectorDrop(S,W),DivergentStock(X,S,W),MAAboveSinceVolume(X,W)

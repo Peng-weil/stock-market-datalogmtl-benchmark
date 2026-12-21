@@ -1,0 +1,1 @@
+AuditResult(X,S,W):-BelongsToSector(X,S,W),SectorRally(S,W),WindowReturn_GT_0(X,W)

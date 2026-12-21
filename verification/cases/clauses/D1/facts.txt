@@ -1,0 +1,6 @@
+CloseAt(apart_k,apart_q,apart_n)@[32,32]
+CloseAt(positive_k,positive_q,positive_n)@[0,12]
+CloseAt(skipfirstcloseinwindow_k,skipfirstcloseinwindow_q,skipfirstcloseinwindow_n)@[0,12]
+FirstCloseInWindow(apart_x,apart_w,apart_k)@[30,30]
+FirstCloseInWindow(positive_x,positive_w,positive_k)@[0,12]
+FirstCloseInWindow(skipcloseat_x,skipcloseat_w,skipcloseat_k)@[0,12]

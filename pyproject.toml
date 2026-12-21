@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stock-market-datalogmtl-benchmark"
+version = "1.0.0"
+description = "Traceable market facts and DatalogMTL reasoning workloads"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE", "LICENSES/*.txt"]
+dependencies = []
+
+[project.optional-dependencies]
+plots = ["matplotlib==3.9.2", "numpy==1.26.4"]
+market-data = ["akshare==1.18.64"]
+dev = ["ruff==0.17.6", "build==1.6.1"]
+
+[project.scripts]
+stockbench = "stockbench.cli:main"
+stockbench-verify = "stockbench_verify.check_example:main"
+stockbench-results = "stockbench.analysis.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+stockbench = ["rules/layered/*.datalogmtl", "rules/recursive/*.datalogmtl"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.format]
+exclude = ["examples/synthetic32/make_example.py"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]

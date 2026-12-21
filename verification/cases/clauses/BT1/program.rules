@@ -1,0 +1,1 @@
+AuditResult(X,W):-VolumeRatio20_GE_1p0(X,W),Diamondplus[1,5]MA5AboveMA20(X,W)

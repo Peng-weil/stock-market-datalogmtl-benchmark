@@ -1,0 +1,1 @@
+AuditResult(X,W):-ElevatedRisk(X,W),DivergentStock(X,S,W)

@@ -1,0 +1,6 @@
+CompoundRiskState(apart_x,apart_w)@[30,30]
+CompoundRiskState(positive_x,positive_w)@[0,12]
+CompoundRiskState(skipconsistentdown_x,skipconsistentdown_w)@[0,12]
+ConsistentDown(apart_x,apart_s,apart_w)@[32,32]
+ConsistentDown(positive_x,positive_s,positive_w)@[0,12]
+ConsistentDown(skipcompoundriskstate_x,skipcompoundriskstate_s,skipcompoundriskstate_w)@[0,12]

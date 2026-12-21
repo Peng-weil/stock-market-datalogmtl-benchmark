@@ -1,0 +1,6 @@
+InDrawdown(apart_x,apart_p,apart_w,apart_k)@[30,30]
+InDrawdown(positive_x,positive_p,positive_w,positive_k)@[0,12]
+InDrawdown(skipsuspendedstep_x,skipsuspendedstep_p,skipsuspendedstep_w,skipsuspendedstep_k)@[0,12]
+SuspendedStep(apart_k,apart_n)@[30,30]
+SuspendedStep(positive_k,positive_n)@[0,12]
+SuspendedStep(skipindrawdown_k,skipindrawdown_n)@[0,12]

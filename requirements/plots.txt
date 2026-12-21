@@ -1,0 +1,3 @@
+# Plotting dependencies.
+matplotlib==3.9.2
+numpy==1.26.4

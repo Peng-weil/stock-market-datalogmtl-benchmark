@@ -1,0 +1,1 @@
+AuditResult(X,S,W):-StrongMomentum(X,W),SectorSupportedTrend(X,S,W)

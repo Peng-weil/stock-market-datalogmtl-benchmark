@@ -1,0 +1,1 @@
+AuditResult(X,S,W):-SectorContagionRisk(X,S,W),DivergentStock(X,S,W)

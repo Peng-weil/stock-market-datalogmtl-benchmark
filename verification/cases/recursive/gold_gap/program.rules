@@ -1,0 +1,3 @@
+GoldenCross(X,W):-MA5AboveMA20(X,W),Diamondminus[1,1]MA5BelowMA20(X,W)
+CrossEpisode(X,W):-GoldenCross(X,W)
+CrossEpisode(X,W):-MA5AboveMA20(X,W),Diamondminus[1,1]CrossEpisode(X,W)

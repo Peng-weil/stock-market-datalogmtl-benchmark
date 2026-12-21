@@ -1,0 +1,1 @@
+AuditResult(X,S,W):-BelongsToSector(X,S,W),SectorDrop(S,W),RelativeReturn_GE_0p02(X,S,W)

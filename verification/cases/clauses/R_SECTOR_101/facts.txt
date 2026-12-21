@@ -1,0 +1,6 @@
+ConsistentUp(apart_x,apart_s,apart_w)@[30,30]
+ConsistentUp(positive_x,positive_s,positive_w)@[0,12]
+ConsistentUp(skippersistentuptrend_x,skippersistentuptrend_s,skippersistentuptrend_w)@[0,12]
+PersistentUpTrend(apart_x,apart_w)@[32,32]
+PersistentUpTrend(positive_x,positive_w)@[0,12]
+PersistentUpTrend(skipconsistentup_x,skipconsistentup_w)@[0,12]

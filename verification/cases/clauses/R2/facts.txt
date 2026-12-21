@@ -1,0 +1,6 @@
+CrossEpisode(apart_x,apart_w)@[30,30]
+CrossEpisode(positive_x,positive_w)@[0,12]
+CrossEpisode(skipma5abovema20_x,skipma5abovema20_w)@[0,12]
+MA5AboveMA20(apart_x,apart_w)@[30,30]
+MA5AboveMA20(positive_x,positive_w)@[0,12]
+MA5AboveMA20(skipcrossepisode_x,skipcrossepisode_w)@[0,12]

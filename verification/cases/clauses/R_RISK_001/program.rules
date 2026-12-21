@@ -1,0 +1,1 @@
+AuditResult(X,W):-WindowVolatility_GE_0p03(X,W)

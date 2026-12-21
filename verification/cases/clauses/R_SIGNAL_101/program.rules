@@ -1,0 +1,1 @@
+AuditResult(X,W):-PersistentUpTrend(X,W),MomentumLongSignal(X,W)
